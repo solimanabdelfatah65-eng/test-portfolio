@@ -877,6 +877,49 @@ body {
   font-size: 0.9rem;
 }
 
+.footer-rights {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+  line-height: 1.8;
+}
+
+.footer-ilsemo-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.18rem 0.72rem;
+  border-radius: 999px;
+  background: linear-gradient(135deg, rgba(56, 189, 248, 0.14), rgba(129, 140, 248, 0.16), rgba(192, 132, 252, 0.14));
+  border: 1px solid rgba(56, 189, 248, 0.42);
+  box-shadow: 0 0 18px rgba(56, 189, 248, 0.16), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  transition: transform 0.28s ease, box-shadow 0.28s ease, border-color 0.28s ease;
+}
+
+.footer-ilsemo-badge:hover {
+  transform: translateY(-2px);
+  border-color: rgba(192, 132, 252, 0.6);
+  box-shadow: 0 6px 22px rgba(56, 189, 248, 0.28);
+}
+
+.footer-ilsemo {
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  background: linear-gradient(110deg, #38bdf8 0%, #818cf8 45%, #c084fc 80%, #38bdf8 100%);
+  background-size: 220% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: gradientShimmer 5s linear infinite;
+}
+
+.footer-star {
+  color: var(--accent);
+  font-size: 0.85em;
+  text-shadow: 0 0 10px rgba(56, 189, 248, 0.7);
+}
+
 /* Back to Top Button */
 .back-to-top {
   position: fixed;

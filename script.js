@@ -163,7 +163,7 @@
       "Computer Science & Engineering Student",
       "C++ Problem Solver",
       "HTML & CSS Web Developer",
-      "New Mansoura University • ILSEMO",
+      "New Mansoura University • Ilsemo",
     ];
     let phraseIndex = 0;
     let charIndex = phrases[0].length;
